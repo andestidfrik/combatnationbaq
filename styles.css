@@ -157,15 +157,8 @@ footer small{color:var(--gris);font-size:.78rem}
 .tp-nota{margin-top:18px;font-size:.78rem;color:var(--gris);letter-spacing:.06em}
 @media(max-width:900px){.tp .wrap{grid-template-columns:1fr;gap:30px}.tp-lista li{flex-direction:column;gap:2px}}
 
-/* Boxeo resaltado (sutil) */
-.card.fav{background:var(--negro);color:var(--blanco)}
-.card.fav p{color:var(--gris)}
-.card.fav::before{background:var(--blanco)}
-.card.fav:hover{background:#2a2a28}
 .card h3{font-size:clamp(1.05rem,1.9vw,1.35rem);overflow-wrap:anywhere}
 .tabla small{display:block;color:var(--gris);font-size:.74rem;margin-top:2px}
-.tabla tr.fav td{background:rgba(255,255,255,.07)}
-.tabla tr.fav td:first-child{box-shadow:inset 4px 0 0 var(--blanco)}
 @media(max-width:1000px){.grid-cls{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.grid-cls{grid-template-columns:1fr}}
 
@@ -183,3 +176,7 @@ input::placeholder,textarea::placeholder{color:#9a9a98}
 .galeria div{transition:filter .4s}
 .galeria div:hover{filter:none}
 .tp{background:linear-gradient(rgba(0,0,0,.93),rgba(0,0,0,.96)),url("assets/DSC_4452.jpg") center/cover no-repeat,#000}
+
+/* Otras opciones de precio */
+.otros{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(29,29,27,.2);font-size:.95rem;color:#3d3d3b}
+.otros b{font-family:var(--f-titulo);font-weight:900;font-style:italic;text-transform:uppercase;color:var(--negro);margin-right:8px}
