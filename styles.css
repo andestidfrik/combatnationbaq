@@ -217,3 +217,12 @@ input::placeholder,textarea::placeholder{color:#9a9a98}
 @media(max-width:360px){
   .btn{padding:13px 18px;letter-spacing:.08em}
 }
+
+/* Preguntas frecuentes */
+.faq{margin-top:40px;max-width:860px}
+.faq details{border-bottom:1px solid rgba(255,255,255,.16)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:600;position:relative;font-size:1.02rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:1.6rem;font-weight:400;color:var(--gris);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--gris);padding:0 40px 22px 0}
